@@ -1,6 +1,6 @@
 ## Administrators
 
-Simply install the Unite jar file in your _Minecraft: Java Edition_ server's /plugins folder.
+Simply install the Unite jar file in your _Minecraft: Java Edition_ server's /plugins folder. [Download](https://www.spigotmc.org/resources/unite.95217/)
 
 ## Developers
 
