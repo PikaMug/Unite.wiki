@@ -44,8 +44,8 @@ public void onEnable() {
     
     if (partyProvider != null) {
         final String partyId = partyProvider.getPartyId(Bukkit.getPlayer("Jeb").getUniqueId());
-        for (final UUID id : partyProvider.getMembers(partyId)) {
-            Bukkit.getPlayer(id).sendMessage("Welcome to Jeb's party!");
+        for (final UUID memberId : partyProvider.getMembers(partyId)) {
+            Bukkit.getPlayer(memberId).sendMessage("Welcome to Jeb's party!");
         }
     }
 }
