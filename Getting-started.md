@@ -1,6 +1,6 @@
 ## Administrators
 
-Simply install the Unite jar file in the /plugins folder of your _Minecraft: Java Edition_ server running Bukkit/Spigot/Paper. [Download](https://www.spigotmc.org/resources/unite.95217/)
+Install the Unite jar file in the /plugins folder of your _Minecraft: Java Edition_ server running Bukkit/Spigot/Paper. [Download](https://www.spigotmc.org/resources/unite.95217/)
 
 ## Developers
 
